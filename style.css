@@ -516,30 +516,31 @@ footer .vr {
   box-shadow: var(--shadow-hover);
 }
 
-.social-links .dribble {
-  color: #f33a7e;
+.social-links .github {
+  color: #181717;
 }
 
-.social-links .dribble:hover {
-  background-color: #f33a7e;
+.social-links .github:hover {
+  background-color: #181717;
   color: var(--white);
 }
 
-.social-links .whatsapp {
-  color: #25d366;
+.social-links .linkedin {
+  color: #0A66C2;
 }
 
-.social-links .whatsapp:hover {
-  background-color: #25d366;
+.social-links .linkedin:hover {
+  background-color: #0A66C2;
   color: var(--white);
 }
 
-.social-links .behance {
-  color: #255afc;
+.social-links .instagram {
+  color: #E4405F;
+  
 }
 
-.social-links .behance:hover {
-  background-color: #255afc;
+.social-links .instagram:hover {
+  background-color:#E4405F;
   color: var(--white);
 }
 

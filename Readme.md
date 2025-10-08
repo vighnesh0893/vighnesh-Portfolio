@@ -19,11 +19,14 @@ Welcome to my **Personal Portfolio Website** — a modern, responsive, and inter
 
 ## 📸 Screenshots  
 
-| Home Page | About Section | Projects Section |
+| Home Page | Service Section | About Section | Projects Section | Contact | Footer |
 |------------|----------------|------------------|
-| ![Home](./screenshots/home.png) | 
- ![About](./screenshots/about.png) | 
- ![Projects](./screenshots/projects.png) |
+| ![Home](./assets/pics/home.png) |
+ ![Services](./assets/pics/Service.png) |
+ ![About](./assets/pics/about.png) | 
+ ![Projects](./assets/pics/projects.png) |
+ ![Contact](./assets/pics/contact.png) |
+ ![Footer](./assets/pics/footer.png) |
 
 ---
 
