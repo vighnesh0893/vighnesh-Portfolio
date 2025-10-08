@@ -19,14 +19,24 @@ Welcome to my **Personal Portfolio Website** — a modern, responsive, and inter
 
 ## 📸 Screenshots  
 
-| Home Page | Service Section | About Section | Projects Section | Contact | Footer |
-|------------|----------------|------------------|
-| ![Home](./assets/pics/home.png) |
- ![Services](./assets/pics/Service.png) |
- ![About](./assets/pics/about.png) | 
- ![Projects](./assets/pics/projects.png) |
- ![Contact](./assets/pics/contact.png) |
- ![Footer](./assets/pics/footer.png) |
+### 🏠 Home Page  
+<img src="./assets/pics/home.png" alt="Home Page" height="300"/>
+
+### 🧰 Services Section  
+<img src="./assets/pics/Service.png" alt="Services Section" height="300"/>
+
+### 👤 About Page  
+<img src="./assets/pics/about.png" alt="About Page" height="300"/>
+
+### 💻 Projects Section  
+<img src="./assets/pics/projects.png" alt="Projects Section" height="300"/>
+
+### ✉️ Contact Page  
+<img src="./assets/pics/contact.png" alt="Contact Page" height="300"/>
+
+### ⚓ Footer Section  
+<img src="./assets/pics/footer.png" alt="Footer Section" height="300"/>
+
 
 ---
 
